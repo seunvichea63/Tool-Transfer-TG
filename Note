@@ -1,0 +1,3 @@
+cd "C:\Tools-Transfer-member\_SELLER_ONLY"
+$env:PYTHONPATH="..\api"
+python generate_license.py
